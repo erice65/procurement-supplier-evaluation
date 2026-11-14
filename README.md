@@ -33,3 +33,37 @@ had the weakest on-time rate for _every_ supplier (~40% vs. 48–54% for other c
 | 3 | Alpha_Inc | $6.43M | 39.58 | 97.64 | 93.62 | 75.89 | **76.68** |
 | 4 | Beta_Supplies | $7.37M | 46.02 | 90.22 | 75.64 | 70.51 | **70.60** |
 | 5 | Delta_Logistics | $7.37M | 49.58 | 85.37 | 60.82 | 70.18 | **66.49** |
+
+## Methodology
+
+**TQCC score.** There are four dimensions, each scored 0–100 and weighted equally (25%):
+- **Time:** % of orders delivered within 10 days (a stand-in, since the data has no SLA field)
+- **Quality:** 100 × (1 − average defect rate)
+- **Compliance:** % of orders marked compliant
+- **Completion:** % of orders fully delivered
+
+Spend was left out of the score because it measures volume, not performance. It's shown alongside the scores for context.
+
+**Data cleaning decisions**
+- Excluded 68 "Delivered" orders with no delivery date from delivery-time metrics
+- Excluded one order delivered *before* its order date (data entry error)
+- Treated missing defect counts as unrecorded, not zero
+- Included partially delivered orders in delivery metrics
+- Filtered by order status based on what each metric measures (e.g., spend excludes cancelled orders; compliance doesn't)
+
+## Limitations & Next Steps
+
+- The 10-day on-time threshold is an assumption. Category-specific SLAs (especially for MRO) would be more accurate.
+- Equal weighting is a baseline. In practice, weights would reflect business priorities.
+- There's no "received units" field, so cancelled orders with defect counts can't be fully explained.
+- Next step: track scores over time instead of as a single snapshot.
+
+## Repository Contents
+
+| Folder | Contents |
+|---|---|
+| [`sql/`](sql/) | All cleaning and analysis queries, including the TQCC scoring query |
+| [`data/`](data/) | Raw dataset, dashboard export, and final scorecard |
+| [`dashboard/`](dashboard/) | Tableau workbook (.twbx) |
+| [`report/`](report/) | Full written analysis (PDF) |
+| [`images/`](images/) | Dashboard screenshot |
