@@ -25,5 +25,11 @@ had the weakest on-time rate for _every_ supplier (~40% vs. 48–54% for other c
 - **On-time delivery is weak system-wide**(47.76% overall), which points to unrealistic lead time expectations or fulfillment issues rather than a single bad vendor.
 
 ## Supplier Scorecard
-| **Rank** | **Supplier** | **Total Spend** | **Time** | **Quality** | **Compliance** | **Completion** | **TQCC** |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+
+| Rank | Supplier | Total Spend | Time | Quality | Compliance | Completion | **TQCC** |
+|---|---|---|---|---|---|---|---|
+| 1 | Epsilon_Group | $7.94M | 47.11 | 96.93 | 98.19 | 72.29 | **78.63** |
+| 2 | Gamma_Co | $7.38M | 55.45 | 94.98 | 86.01 | 72.03 | **77.12** |
+| 3 | Alpha_Inc | $6.43M | 39.58 | 97.64 | 93.62 | 75.89 | **76.68** |
+| 4 | Beta_Supplies | $7.37M | 46.02 | 90.22 | 75.64 | 70.51 | **70.60** |
+| 5 | Delta_Logistics | $7.37M | 49.58 | 85.37 | 60.82 | 70.18 | **66.49** |
