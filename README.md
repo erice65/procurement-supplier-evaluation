@@ -25,4 +25,4 @@ had the weakest on-time rate for _every_ supplier (~40% vs. 48–54% for other c
 - **On-time delivery is weak system-wide**(47.76% overall), which points to unrealistic lead time expectations or fulfillment issues rather than a single bad vendor.
 
 ## Supplier Scorecard
-| **Rank** || **Supplier** || **Total Spend** || **Time** || **Quality** || **Compliance** || **Completion** || **TQCC** |
+| **Rank** | **Supplier** | **Total Spend** | **Time** | **Quality** | **Compliance** | **Completion** | **TQCC** |
