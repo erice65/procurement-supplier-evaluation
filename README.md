@@ -1,4 +1,4 @@
-#Procurement Supplier Performance Analysis
+# Procurement Supplier Performance Analysis
 Evaluated 5 suppliers across 5 item categories using a composite **TQCC score** (Time, Quality, Compliance, Completion) to rank vendors on reliability rather than spend alone.
 
 **Tools:** PostgreSQL (Supabase), Tableau Public
