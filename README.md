@@ -8,3 +8,7 @@ Evaluated 5 suppliers across 5 item categories using a composite **TQCC score** 
 
 **Dashboard:** [View on Tableau Public](https://public.tableau.com/views/ProcurementProject1/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 ![Dashboard](images/dashboard.png)
+
+## Business Problem
+Suppliers are often judged based on how much business they get. However, a high-spend suplier isn't necessarily a reliable one. This project asks: **which suppliers deliver the best combination of 
+on-time delivery, quality, compliance, and order completion?**
