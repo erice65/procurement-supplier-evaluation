@@ -7,3 +7,4 @@ Evaluated 5 suppliers across 5 item categories using a composite **TQCC score** 
 ~775 purchase orders, Jan 2022 – Dec 2023
 
 **Dashboard:** [View on Tableau Public](https://public.tableau.com/views/ProcurementProject1/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+![Dashboard](images/dashboard.png)
