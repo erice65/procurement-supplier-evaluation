@@ -26,3 +26,4 @@ had the weakest on-time rate for _every_ supplier (~40% vs. 48–54% for other c
 
 ## Supplier Scorecard
 | **Rank** | **Supplier** | **Total Spend** | **Time** | **Quality** | **Compliance** | **Completion** | **TQCC** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
