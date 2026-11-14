@@ -37,12 +37,12 @@ had the weakest on-time rate for _every_ supplier (~40% vs. 48–54% for other c
 ## Methodology
 
 **TQCC score.** There are four dimensions, each scored 0–100 and weighted equally (25%):
-- **Time:** % of orders delivered within 10 days (a stand-in, since the data has no SLA field)
+- **Time:** % of orders delivered within 10 days (a placeholder target, since the data has no SLA field)
 - **Quality:** 100 × (1 − average defect rate)
 - **Compliance:** % of orders marked compliant
 - **Completion:** % of orders fully delivered
 
-Spend was left out of the score because it measures volume, not performance. It's shown alongside the scores for context.
+Spend was left out of the score because it measures historical volume, not performance. It is shown alongside the scores for context.
 
 **Data cleaning decisions**
 - Excluded 68 "Delivered" orders with no delivery date from delivery-time metrics
@@ -53,7 +53,7 @@ Spend was left out of the score because it measures volume, not performance. It'
 
 ## Limitations & Next Steps
 
-- The 10-day on-time threshold is an assumption. Category-specific SLAs (especially for MRO) would be more accurate.
+- The 10-day on-time threshold is an assumption. In practice, category-specific SLAs (especially for MRO) would be more accurate.
 - Equal weighting is a baseline. In practice, weights would reflect business priorities.
 - There's no "received units" field, so cancelled orders with defect counts can't be fully explained.
 - Next step: track scores over time instead of as a single snapshot.
