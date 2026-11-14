@@ -22,4 +22,7 @@ Ranking by spend alone would have put it last.
 - **Quality is a supplier train; on-time delivery is a category issue.** Each supplier's defect rate stayed nearly flat across categories, while the MRO category
 had the weakest on-time rate for _every_ supplier (~40% vs. 48–54% for other categories).
 
-- **On-time delivery is weak system-wide**(47.76% overall), which points to unrealistic lead time expectations or fulffillment issues rather than a single bad vendor.
+- **On-time delivery is weak system-wide**(47.76% overall), which points to unrealistic lead time expectations or fulfillment issues rather than a single bad vendor.
+
+## Supplier Scorecard
+|**Rank**||**Supplier**||**Total Spend**||**Time**||**Quality**||**Compliance**||**Completion**||**TQCC**|
