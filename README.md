@@ -13,7 +13,7 @@ Evaluated 5 suppliers across 5 item categories using a composite **TQCC score** 
 Suppliers are often judged based on how much business they get. However, a high-spend suplier isn't necessarily a reliable one. This project asks: **which suppliers deliver the best combination of 
 on-time delivery, quality, compliance, and order completion?**
 
-##Key Findings
+## Key Findings
 -**Spend ≠ performance.** Alpha_Inc was the lowest-spend supplier, yet it had the best quality score and ranked 3rd overall, ahead of two higher-spend suppliers.
 Ranking by spend alone would have put it last.
 -**Epsilon_Group ranked 1rst**(TQCC 78.63).**Delta_Logistics ranked last**(66.49), dragged down mainly by a 60.8% compliance rate.
